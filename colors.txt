@@ -2,3 +2,5 @@ Red is the first color of the rainbow.
 orange is the second color
 yellow is the third color
 green is fourth color
+blue is fifth color
+
